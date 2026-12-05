@@ -17,16 +17,13 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=udoymartin&theme=github-dark&mode=dark" alt="udoymartin's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=udoymartin&theme=nightowl&hide_border=true&cache_seconds=86400" alt="udoymartin's GitHub Streak" width="49%" />
 </p>
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=udoymartin&theme=github-dark&mode=dark" alt="Top Languages" width="90%"/>
 </p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=udoymartin&theme=github-dark&mode=dark" alt="Feelingz_developer's GitHub Trophies" />
-</p>
+
 
 
 <div align="center">
